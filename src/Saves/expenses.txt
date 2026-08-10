@@ -1,0 +1,3 @@
+food.banana.2
+food.apple.1
+car.tire.100
